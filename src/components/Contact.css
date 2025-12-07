@@ -1,0 +1,144 @@
+.contact-section {
+  min-height: 100vh;
+  padding: 5rem 2rem;
+  display: flex;
+  align-items: center;
+}
+
+.contact-content {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contact-intro {
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.87);
+  margin-bottom: 3rem;
+  line-height: 1.8;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  font-size: 1.1rem;
+  padding: 1rem;
+  background: rgba(100, 108, 255, 0.05);
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.contact-item:hover {
+  background: rgba(100, 108, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+.contact-icon {
+  font-size: 1.5rem;
+}
+
+.contact-item a {
+  color: rgba(255, 255, 255, 0.87);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.contact-item a:hover {
+  color: #646cff;
+}
+
+.contact-item span {
+  color: rgba(255, 255, 255, 0.87);
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.social-link {
+  padding: 0.75rem 2rem;
+  background: #646cff;
+  color: white;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border: 2px solid #646cff;
+}
+
+.social-link:hover {
+  background: transparent;
+  color: #646cff;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(100, 108, 255, 0.3);
+}
+
+@media (max-width: 768px) {
+  .contact-section {
+    padding: 3rem 1rem;
+  }
+
+  .contact-intro {
+    font-size: 1rem;
+    margin-bottom: 2rem;
+  }
+
+  .contact-item {
+    font-size: 1rem;
+    padding: 0.75rem;
+  }
+
+  .contact-icon {
+    font-size: 1.3rem;
+  }
+
+  .social-links {
+    gap: 1rem;
+  }
+
+  .social-link {
+    padding: 0.6rem 1.5rem;
+    font-size: 0.9rem;
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  .contact-intro {
+    color: #213547;
+  }
+
+  .contact-item {
+    background: rgba(100, 108, 255, 0.08);
+  }
+
+  .contact-item:hover {
+    background: rgba(100, 108, 255, 0.15);
+  }
+
+  .contact-item a,
+  .contact-item span {
+    color: #213547;
+  }
+
+  .social-link {
+    background: #646cff;
+    color: white;
+  }
+
+  .social-link:hover {
+    background: transparent;
+    color: #646cff;
+  }
+}

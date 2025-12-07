@@ -1,0 +1,103 @@
+.education-section {
+  min-height: 100vh;
+  padding: 5rem 2rem;
+  display: flex;
+  align-items: center;
+}
+
+.education-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.education-item {
+  background: rgba(100, 108, 255, 0.05);
+  border-left: 3px solid #646cff;
+  padding: 2rem;
+  border-radius: 8px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.education-item:hover {
+  transform: translateX(10px);
+  box-shadow: 0 5px 20px rgba(100, 108, 255, 0.2);
+}
+
+.education-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+  gap: 1rem;
+}
+
+.education-degree {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.95);
+  margin-bottom: 0.5rem;
+}
+
+.education-institution {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1rem;
+}
+
+.education-period {
+  color: #646cff;
+  font-size: 0.9rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.education-details {
+  color: rgba(255, 255, 255, 0.87);
+  line-height: 1.6;
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .education-section {
+    padding: 3rem 1rem;
+  }
+
+  .education-header {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .education-period {
+    white-space: normal;
+  }
+
+  .education-degree {
+    font-size: 1.3rem;
+  }
+
+  .education-item {
+    padding: 1.5rem;
+  }
+
+  .education-item:hover {
+    transform: translateX(5px);
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  .education-item {
+    background: rgba(100, 108, 255, 0.08);
+  }
+
+  .education-degree {
+    color: #213547;
+  }
+
+  .education-institution {
+    color: rgba(33, 53, 71, 0.7);
+  }
+
+  .education-details {
+    color: #213547;
+  }
+}

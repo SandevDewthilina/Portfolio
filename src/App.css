@@ -1,0 +1,18 @@
+.app {
+  width: 100%;
+  min-height: 100vh;
+}
+
+main {
+  padding-top: 70px;
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+@media (max-width: 768px) {
+  main {
+    padding-top: 60px;
+  }
+}
